@@ -1,0 +1,122 @@
+[
+  {
+    "year": 2025,
+    "category": "Saude",
+    "district": "Centro",
+    "value": 82,
+    "description": "Cobertura demonstrativa de atencao primaria (%)",
+    "lat": -3.7305,
+    "lng": -38.5267,
+    "source": "Dados demonstrativos do projeto"
+  },
+  {
+    "year": 2025,
+    "category": "Saude",
+    "district": "Messejana",
+    "value": 76,
+    "description": "Cobertura demonstrativa de atencao primaria (%)",
+    "lat": -3.8318,
+    "lng": -38.4936,
+    "source": "Dados demonstrativos do projeto"
+  },
+  {
+    "year": 2025,
+    "category": "Saude",
+    "district": "Barra do Ceara",
+    "value": 68,
+    "description": "Cobertura demonstrativa de atencao primaria (%)",
+    "lat": -3.7066,
+    "lng": -38.5809,
+    "source": "Dados demonstrativos do projeto"
+  },
+  {
+    "year": 2025,
+    "category": "Educacao",
+    "district": "Aldeota",
+    "value": 91,
+    "description": "Indice demonstrativo de acesso escolar",
+    "lat": -3.7396,
+    "lng": -38.4937,
+    "source": "Dados demonstrativos do projeto"
+  },
+  {
+    "year": 2025,
+    "category": "Educacao",
+    "district": "Parangaba",
+    "value": 79,
+    "description": "Indice demonstrativo de acesso escolar",
+    "lat": -3.7747,
+    "lng": -38.5627,
+    "source": "Dados demonstrativos do projeto"
+  },
+  {
+    "year": 2025,
+    "category": "Educacao",
+    "district": "Jangurussu",
+    "value": 64,
+    "description": "Indice demonstrativo de acesso escolar",
+    "lat": -3.8422,
+    "lng": -38.5356,
+    "source": "Dados demonstrativos do projeto"
+  },
+  {
+    "year": 2025,
+    "category": "Mobilidade",
+    "district": "Centro",
+    "value": 88,
+    "description": "Indice demonstrativo de oferta de transporte",
+    "lat": -3.7305,
+    "lng": -38.5267,
+    "source": "Dados demonstrativos do projeto"
+  },
+  {
+    "year": 2025,
+    "category": "Mobilidade",
+    "district": "Messejana",
+    "value": 72,
+    "description": "Indice demonstrativo de oferta de transporte",
+    "lat": -3.8318,
+    "lng": -38.4936,
+    "source": "Dados demonstrativos do projeto"
+  },
+  {
+    "year": 2024,
+    "category": "Saude",
+    "district": "Centro",
+    "value": 78,
+    "description": "Cobertura demonstrativa de atencao primaria (%)",
+    "lat": -3.7305,
+    "lng": -38.5267,
+    "source": "Dados demonstrativos do projeto"
+  },
+  {
+    "year": 2024,
+    "category": "Educacao",
+    "district": "Parangaba",
+    "value": 74,
+    "description": "Indice demonstrativo de acesso escolar",
+    "lat": -3.7747,
+    "lng": -38.5627,
+    "source": "Dados demonstrativos do projeto"
+  },
+  {
+    "year": 2024,
+    "category": "Mobilidade",
+    "district": "Praia de Iracema",
+    "value": 81,
+    "description": "Indice demonstrativo de oferta de transporte",
+    "lat": -3.7218,
+    "lng": -38.5147,
+    "source": "Dados demonstrativos do projeto"
+  },
+  {
+    "year": 2023,
+    "category": "Mobilidade",
+    "district": "Mondubim",
+    "value": 59,
+    "description": "Indice demonstrativo de oferta de transporte",
+    "lat": -3.8033,
+    "lng": -38.5759,
+    "source": "Dados demonstrativos do projeto"
+  }
+]

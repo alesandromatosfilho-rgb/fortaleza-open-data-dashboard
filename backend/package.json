@@ -1,0 +1,27 @@
+{
+  "name": "fortaleza-open-data-dashboard-backend",
+  "version": "1.0.0",
+  "description": "API do dashboard de dados abertos de Fortaleza com SQLite local.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node scripts/seed.js",
+    "seed:append": "node scripts/seed.js --append",
+    "test": "node --check server.js"
+  },
+  "keywords": [
+    "fortaleza",
+    "open-data",
+    "dashboard",
+    "express",
+    "sqlite"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
